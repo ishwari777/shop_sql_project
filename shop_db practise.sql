@@ -197,3 +197,5 @@ having count(quantity) >4 ;
 SELECT * FROM customers;
 select distinct(pname) from products;
 select * from products;
+select *from orders;
+select * from order_items;
