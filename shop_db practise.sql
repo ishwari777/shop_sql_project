@@ -193,3 +193,7 @@ having count(quantity) >4 ;
 # inear join , left join , right join , exclusively  left and right joins 
 #outer join -  union(left+right), full outer join union all(left+right)
 # cross joins and self join and subqueries 
+
+SELECT * FROM customers;
+select distinct(pname) from products;
+select * from products;
